@@ -3,7 +3,7 @@ title: O Ambiente de Desenvolvimento
 ---
 ## IDE
 
-Antes de começarmos a escrever código e criar sites, vamos configurar nossos computadores com alguns programas que vão nos ajudar a trabalhar de forma mais eficiente.
+Antes de começarmos a escrever códigos e criar sites, precisamos configurar nossos computadores com alguns programas que vão nos ajudar a trabalhar de forma mais eficiente.
 
 No passado, era comum ter que baixar vários programas diferentes para configurar um ambiente de desenvolvimento local com um bom editor de texto, um servidor local, controle de versão, compiladores/interpretadores, emuladores e clientes FTP.
 
@@ -17,7 +17,7 @@ Algumas IDEs populares que podemos usar para desenvolver projetos em HTML/JavaSc
 
 Todas são bem parecidas em suas funcionalidades básicas. Algumas são mais adequadas para trabalhar com linguagens ou sistemas operacionais específicos. Outras são mais customizáveis e extensíveis por meio de plugins.
 
-A que parece funcionar de forma mais consistente entre diferentes sistemas operacionais, linguagens de programação e domínios de aplicação é o Visual Studio Code, da Microsoft.
+Uma ferramenta que funciona de forma bem consistente entre diferentes sistemas operacionais, linguagens de programação e domínios de aplicação é o Visual Studio Code, da Microsoft.
 
 É gratuito, fácil de configurar e tem muitos plugins úteis que vão nos ajudar a escrever, manter e compartilhar nossos projetos em HTML/JavaScript.
 
@@ -39,7 +39,7 @@ Uma extensão que cria projetos independentes rapidamente, preparando os arquivo
 
 ### [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer)
 
-Isso facilita iniciar um servidor web local para que possamos visualizar, testar e corrigir nosso projeto antes de publicá-lo em um servidor público na internet.
+Isso facilita iniciar um servidor web local (localhost) para que possamos visualizar, testar e corrigir nosso projeto antes de publicá-lo em um servidor público na internet.
 
 ### [Prettier](https://marketplace.visualstudio.com/items?itemName=esbenp.prettier-vscode)
 
