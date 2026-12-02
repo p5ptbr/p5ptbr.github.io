@@ -5,28 +5,28 @@ title: Git e GitHub
 
 Junto com uma boa IDE, outra ferramenta indispensável para trabalhar com código é um sistema de controle de versão.
 
-Um sistema de controle de versão é fundamental quando começamos a trabalhar em projetos cada vez maiores com equipes cada vez maiores, mas eles também são muito úteis mesmo quando trabalhamos sozinhos em trabalhos e projetos.
+Um sistema de controle de versão é fundamental quando começamos a trabalhar em projetos mais complexos com equipes cada vez maiores, mas também são muito úteis mesmo quando trabalhamos sozinhos em trabalhos e projetos.
 
 Eles evitam que acabemos nesta situação:
 <div class="scaled-images left w100">
   <img src="{{ '/assets/images/intro/git-00.jpg' | relative_url }}">
 </div>
 
-Eles fazem isso registrando todas as mudanças em nossos arquivos, e oferecendo mecanismos para voltarmos no tempo a qualquer versão do nosso código salva no histórico.
+Eles fazem isso registrando todas as mudanças em nossos arquivos, e oferecendo mecanismos para voltarmos no tempo a qualquer versão de um código salva no histórico.
 
 <div class="scaled-images left w75">
   <img src="{{ '/assets/images/intro/git-01.jpg' | relative_url }}">
 </div>
 
-Isso nos dá outro nível de *salvamento* dos nossos arquivos. Um que não só nos permite ver depois o que foi adicionado, removido ou modificado em cada um dos nossos arquivos, mas também quando e por quem. Também tem formas de agrupar as mudanças feitas em arquivos diferentes, para que possamos acompanhar melhor como as diferentes partes de um projeto se relacionam.
+Isso nos dá outro nível de *salvamento* de arquivos. Não só permitindo ver depois o que foi adicionado, removido ou modificado em cada um dos arquivos em um projeto, mas também quando e por quem. Também tem formas de agrupar as mudanças feitas em arquivos diferentes, para que possamos acompanhar melhor como as diferentes partes de um projeto se relacionam.
 
-Podemos, com certeza, usar um sistema de controle de versão sozinhos para acompanhar as mudanças em nossos arquivos, mas se estivermos trabalhando em um projeto com outra pessoa que também esteja usando um sistema de controle de versão em seu computador, podemos usar o controle de versão para sincronizar as mudanças que fazemos nos arquivos compartilhados.
+Podemos usar um sistema de controle de versão para acompanhar as mudanças em arquivos, mas se estivermos trabalhando em um projeto com outra pessoa que também esteja usando um sistema de controle de versão em seu computador, podemos sincronizar as mudanças que fazemos nos arquivos compartilhados.
 
 <div class="scaled-images left w75">
   <img src="{{ '/assets/images/intro/git-02.jpg' | relative_url }}">
 </div>
 
-Um sistema de controle de versão também nos ajuda a acompanhar diferentes versões do nosso código. Além de sempre podermos voltar a algum ponto do histórico do nosso código, também podemos *ramificar* (branch) nosso histórico e manter versões paralelas dos nossos arquivos.
+Um sistema de controle de versão também ajuda a acompanhar diferentes versões do código. Além de sempre podermos voltar a algum ponto do histórico do código, também podemos *ramificar* (branch) o histórico e manter versões paralelas dos arquivos.
 
 Isso pode ser muito útil quando estamos experimentando e testando diferentes estratégias e métodos para implementar um algoritmo ou procedimento. Um sistema de controle de versão vai nos ajudar a alternar entre essas versões sem perder nenhuma informação.
 
@@ -42,7 +42,7 @@ O sistema de controle de versão mais popular, robusto, social e cheio de recurs
   <img src="https://cdn.stackoverflow.co/images/jo7n4k8s/production/c52f86a87dfbcaa1bf9674c6e9ca55f7bb446afe-890x188.png">
 </div>
 
-É o que a maioria das empresas, equipes e indivíduos usa, não só para código, mas cada vez mais para vários tipos de arquivos baseados em texto. Sua popularidade provavelmente não é por acaso, estando ligada à popularidade do GitHub, a plataforma web de hospedagem/rede social baseada em nuvem para projetos `git`, mas vamos chegar ao GitHub em seguida.
+É o que a maioria das empresas, equipes e programadores usa, não só para código, mas cada vez mais para vários tipos de arquivos baseados em texto. Sua popularidade provavelmente não é por acaso, estando ligada à popularidade do GitHub, a plataforma web de hospedagem/rede social baseada em nuvem para projetos `git`, mas daqui a pouco vamos falar do GitHub.
 
 Vamos começar olhando apenas para o `git`, o software de controle de versão, rodando em nossas máquinas locais.
 
@@ -66,7 +66,7 @@ Em seguida, vamos adicionar dois arquivos ao nosso projeto, um chamado `index.ht
 
 {% include video.html url="intro/git-video-02.webm" %}
 
-O conteúdo exato desses arquivos não é muito importante agora. Só queremos algo que possamos adicionar ao controle de versão. Poderíamos muito bem ter começado com algum projeto que já tivéssemos no computador.
+O conteúdo exato desses arquivos não é muito importante agora. Só queremos algo que possamos adicionar ao controle de versão. Poderíamos muito bem ter começado com algum projeto preexistente no computador.
 
 Agora, vamos mudar para o app do GitHub para *inicializar* nosso *repositório*. *Repositório* é só uma palavra chique para nossa pasta/diretório/projeto depois que ele é adicionado ao controle de versão. Uma coisa a observar: ao selecionar o `Local Path` do nosso repositório, queremos selecionar o diretório pai do nosso projeto existente, e NÃO o diretório do projeto em si. No nosso exemplo, selecionamos a pasta `Creative-Coding`, e não a pasta `HW01`.
 

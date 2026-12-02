@@ -11,13 +11,11 @@ Por enquanto, vamos voltar aos anos $$1930$$, quando duas ideias matemáticas ab
 
 ### A Máquina de Turing
 
-O matemático inglês Alan Turing concebeu a [Máquina de Turing](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_Turing) em $$1936$$, durante seu doutorado na Universidade de Princeton.
+O matemático inglês Alan Turing desenvolveu a [Máquina de Turing](https://pt.wikipedia.org/wiki/M%C3%A1quina_de_Turing) em $$1936$$, durante seu doutorado na Universidade de Princeton.
 
 A Máquina de Turing é um modelo conceitual de computação que descreve uma máquina simples capaz de realizar computações arbitrariamente complexas a partir de um pequeno conjunto de regras.
 
-Em sua forma mais simples, a máquina consiste em uma fita infinita que armazena símbolos que representam dados e instruções. Durante sua operação, a máquina lê um símbolo da fita e, dependendo do valor lido, pode escrever um novo símbolo, mover-se uma posição para ler o próximo símbolo ou simplesmente parar.
-
-Só isso.
+Em sua forma mais simples, consiste em uma fita infinita que armazena símbolos que representam dados e instruções. Durante sua operação, a máquina lê um símbolo da fita e, dependendo do valor lido, pode escrever um novo símbolo, mover-se uma posição para ler o próximo símbolo ou simplesmente parar. Simples.
 
 <div class="scaled-images">
   <img src="{{ '/assets/images/intro/turing-machine.jpg' | relative_url }}">
